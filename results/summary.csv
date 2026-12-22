@@ -1,0 +1,7 @@
+measure,published,optimized,percent_lower
+"disutility, minutes per rider",24.016,23.908,0.45
+"waiting, minutes per rider",3.457,3.436,0.62
+"riding, minutes per rider",19.27,19.164,0.55
+"walking and changing, minutes per rider",1.29,1.308,-1.46
+crowded minutes per rider,0.0,0.0,0.0
+boardings per rider,1.672,1.678,-0.37

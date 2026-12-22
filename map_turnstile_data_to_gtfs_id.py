@@ -1,13 +1,13 @@
 import pandas as pd
 
 # ---------- INPUT FILES ----------
-morning_file = "generated_turnstile_data\MTA_Subway_Aggregated_Ridership_Oct_21_2024_Morning.csv"   # has station_complex_id, ridership
-evening_file = "generated_turnstile_data\MTA_Subway_Aggregated_Ridership_Oct_21_2024_Evening.csv"    # has station_complex_id, ridership
-station_map_file = "datasets\MTA_Subway_Stations_20251204.csv"  # has 'Complex ID', 'GTFS Stop ID', etc.
+morning_file = "generated_turnstile_data/MTA_Subway_Aggregated_Ridership_Oct_21_2024_Morning.csv"   # has station_complex_id, ridership
+evening_file = "generated_turnstile_data/MTA_Subway_Aggregated_Ridership_Oct_21_2024_Evening.csv"    # has station_complex_id, ridership
+station_map_file = "datasets/MTA_Subway_Stations_20251204.csv"  # has 'Complex ID', 'GTFS Stop ID', etc.
 
 # ---------- OUTPUT FILES ----------
-morning_output = "generated_turnstile_data\morning_6to10_with_gtfs.csv"
-evening_output = "generated_turnstile_data\evening_4to8_with_gtfs.csv"
+morning_output = "generated_turnstile_data/morning_6to10_with_gtfs.csv"
+evening_output = "generated_turnstile_data/evening_4to8_with_gtfs.csv"
 
 # ---------- LOAD DATA ----------
 morning = pd.read_csv(morning_file)

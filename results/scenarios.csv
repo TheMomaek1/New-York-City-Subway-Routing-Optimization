@@ -1,0 +1,14 @@
+scenario,disutility_percent_lower,waiting_percent_lower,train_minutes_vs_published
+Base case,0.45,0.62,1.0
+Fractional trains allowed,0.45,0.61,1.0
+Waiting counts double,0.59,1.76,1.0
+Crowding ignored,0.45,0.62,1.0
+Crowding counts triple,0.45,0.62,1.0
+Random start 1,0.45,0.76,1.0
+Random start 2,0.45,0.76,1.0
+Random start 3,0.45,0.62,1.0
+Train-minutes at 90%,-1.01,-8.08,0.9
+Train-minutes at 95%,-0.22,-3.65,0.95
+Train-minutes at 105%,1.0,4.07,1.05
+Train-minutes at 110%,1.42,6.59,1.1
+Unlimited trains (upper bound),17.73,99.7,Inf
