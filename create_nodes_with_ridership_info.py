@@ -2,12 +2,12 @@ import pandas as pd
 import numpy as np
 
 # ---------- INPUT FILES ----------
-nodes_file = "generated_graphs\\nodes.csv"
-morning_file = "generated_turnstile_data\\morning_6to10_with_gtfs.csv"
-evening_file = "generated_turnstile_data\\evening_4to8_with_gtfs.csv"
+nodes_file = "generated_graphs/nodes.csv"
+morning_file = "generated_turnstile_data/morning_6to10_with_gtfs.csv"
+evening_file = "generated_turnstile_data/evening_4to8_with_gtfs.csv"
 
 # ---------- OUTPUT FILE ----------
-nodes_output = "generated_graphs\\nodes_with_ridership.csv"
+nodes_output = "generated_graphs/nodes_with_ridership.csv"
 
 # ---------- LOAD DATA ----------
 nodes = pd.read_csv(nodes_file)
@@ -126,7 +126,7 @@ print("M (total morning):", M)
 print("Total positive int demand:", total_pos)
 print("Total negative int demand:", total_neg)
 
-nodes.to_csv("generated_graphs\\nodes_with_balanced_integer_net_ridership.csv", index=False)
+nodes.to_csv("generated_graphs/nodes_with_balanced_integer_net_ridership.csv", index=False)
 
 # ---------- SAVE ----------
 nodes_merged.to_csv(nodes_output, index=False)

@@ -4,7 +4,8 @@
 
 
 
-inspired by 
+Based on GTFStoGraph.py from Roland Beck's GTFS-NetworkX, which was
+inspired by https://github.com/paulgb/gtfs-gexf
 """
 
 import networkx as nx
@@ -21,7 +22,7 @@ import csv
 import numpy as np
 
 
-DATA_ROOT = "C:\\Users\\Administrator\\GTFS-NetworkX\\datasets\\"
+DATA_ROOT = "datasets/"
 TRIPS_FILE = f'{DATA_ROOT}trips.txt'
 ROUTES_FILE = f'{DATA_ROOT}routes.txt'
 STOPS_FILE = f'{DATA_ROOT}stops.txt'
@@ -203,7 +204,7 @@ print("Num nodes:", len(nodes))
 print("Num routes:", len(routes_in_graph))
 
 # --- NODES TABLE ---
-with open('generated_graphs\\nodes.csv', 'w', newline='', encoding='utf-8') as f:
+with open('generated_graphs/nodes.csv', 'w', newline='', encoding='utf-8') as f:
     writer = csv.writer(f)
     writer.writerow(['node_idx', 'stop_id', 'stop_name', 'stop_lon', 'stop_lat'])
     for stop_id in nodes:
@@ -217,14 +218,14 @@ with open('generated_graphs\\nodes.csv', 'w', newline='', encoding='utf-8') as f
         ])
 
 # --- ROUTES TABLE ---
-with open('generated_graphs\\routes.csv', 'w', newline='', encoding='utf-8') as f:
+with open('generated_graphs/routes.csv', 'w', newline='', encoding='utf-8') as f:
     writer = csv.writer(f)
     writer.writerow(['route_idx', 'route_short_name'])
     for r, k in route_index.items():
         writer.writerow([k, r])
 
 # --- EDGES TABLE WITH ROUTE DIMENSION (for x_i_j_r) ---
-with open('generated_graphs\\edges_by_route.csv', 'w', newline='', encoding='utf-8') as f:
+with open('generated_graphs/edges_by_route.csv', 'w', newline='', encoding='utf-8') as f:
     writer = csv.writer(f)
     writer.writerow([
         'edge_idx',
@@ -281,7 +282,7 @@ for row in TRANSFERS:
 print(f"Transfer edges (after mapping to graph nodes): {len(transfer_edges)}")
 
 # Write CSV
-with open('generated_graphs\\transfer_edges.csv', 'w', newline='', encoding='utf-8') as f:
+with open('generated_graphs/transfer_edges.csv', 'w', newline='', encoding='utf-8') as f:
     writer = csv.writer(f)
     writer.writerow([
         'transfer_edge_id',
@@ -354,7 +355,7 @@ import csv
 # For each stop: which routes stop there?
 # ================================
 
-with open('generated_graphs\\stop_routes.csv', 'w', newline='', encoding='utf-8') as f:
+with open('generated_graphs/stop_routes.csv', 'w', newline='', encoding='utf-8') as f:
     writer = csv.writer(f)
     writer.writerow(['stop_id', 'stop_name', 'routes_at_stop'])
 
