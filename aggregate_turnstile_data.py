@@ -1,12 +1,12 @@
 import pandas as pd
 
 # ---- INPUT FILE PATHS ----
-morning_file = "datasets\MTA_Subway_Hourly_Ridership__Oct_21_2024_Morning.csv"   # replace with your actual filename
-evening_file = "datasets\MTA_Subway_Hourly_Ridership__Oct_21_2024_Evening.csv"     # replace with your actual filename
+morning_file = "datasets/MTA_Subway_Hourly_Ridership__Oct_21_2024_Morning.csv"   # replace with your actual filename
+evening_file = "datasets/MTA_Subway_Hourly_Ridership__Oct_21_2024_Evening.csv"     # replace with your actual filename
 
 # ---- OUTPUT FILE PATHS ----
-morning_output = "generated_turnstile_data\MTA_Subway_Aggregated_Ridership_Oct_21_2024_Morning.csv"
-evening_output = "generated_turnstile_data\MTA_Subway_Aggregated_Ridership_Oct_21_2024_Evening.csv"
+morning_output = "generated_turnstile_data/MTA_Subway_Aggregated_Ridership_Oct_21_2024_Morning.csv"
+evening_output = "generated_turnstile_data/MTA_Subway_Aggregated_Ridership_Oct_21_2024_Evening.csv"
 
 def aggregate_ridership(input_file, output_file):
     df = pd.read_csv(input_file)

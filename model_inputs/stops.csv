@@ -1,0 +1,476 @@
+stop_id,complex_id,name,change_minutes
+R01,1,Astoria-Ditmars Blvd,3.0
+R03,2,Astoria Blvd,0.0
+R04,3,30 Av,3.0
+R05,4,Broadway,3.0
+R06,5,36 Av,3.0
+R08,6,39 Av-Dutch Kills,3.0
+R11,613,Lexington Av/59 St,0.0
+R13,8,5 Av/59 St,3.0
+R14,9,57 St-7 Av,3.0
+R15,10,49 St,3.0
+R16,611,Times Sq-42 St,0.0
+R17,607,34 St-Herald Sq,0.0
+R18,13,28 St,3.0
+R19,14,23 St,3.0
+R20,602,14 St-Union Sq,0.0
+R21,16,8 St-NYU,3.0
+R22,17,Prince St,3.0
+R23,623,Canal St,3.0
+Q01,623,Canal St,3.0
+R24,20,City Hall,3.0
+R25,624,Cortlandt St,3.0
+R26,22,Rector St,3.0
+R27,635,Whitehall St-South Ferry,3.0
+R28,620,Court St,3.0
+R29,636,Jay St-MetroTech,3.0
+R30,26,DeKalb Av,3.0
+R31,617,Atlantic Av-Barclays Ctr,0.0
+R32,28,Union St,3.0
+R33,608,4 Av-9 St,3.0
+R34,30,Prospect Av,3.0
+R35,31,25 St,3.0
+R36,32,36 St,0.0
+R39,33,45 St,3.0
+R40,34,53 St,3.0
+R41,35,59 St,0.0
+R42,36,Bay Ridge Av,3.0
+R43,37,77 St,3.0
+R44,38,86 St,3.0
+R45,39,Bay Ridge-95 St,3.0
+D24,617,Atlantic Av-Barclays Ctr,3.0
+D25,41,7 Av,3.0
+D26,42,Prospect Park,3.0
+D27,43,Parkside Av,3.0
+D28,44,Church Av,0.0
+D29,45,Beverley Rd,3.0
+D30,46,Cortelyou Rd,3.0
+D31,47,Newkirk Plaza,0.0
+D32,48,Avenue H,3.0
+D33,49,Avenue J,3.0
+D34,50,Avenue M,3.0
+D35,51,Kings Hwy,0.0
+D37,52,Avenue U,3.0
+D38,53,Neck Rd,3.0
+D39,54,Sheepshead Bay,0.0
+D40,55,Brighton Beach,5.0
+D41,56,Ocean Pkwy,3.0
+D42,57,W 8 St-NY Aquarium,3.0
+D43,58,Coney Island-Stillwell Av,3.0
+B12,59,9 Av,3.0
+B13,60,Fort Hamilton Pkwy,3.0
+B14,61,50 St,3.0
+B15,62,55 St,3.0
+B16,615,62 St,3.0
+B17,64,71 St,3.0
+B18,65,79 St,3.0
+B19,66,18 Av,3.0
+B20,67,20 Av,3.0
+B21,68,Bay Pkwy,3.0
+B22,69,25 Av,3.0
+B23,70,Bay 50 St,3.0
+N02,71,8 Av,3.0
+N03,72,Fort Hamilton Pkwy,3.0
+N04,615,New Utrecht Av,3.0
+N05,74,18 Av,3.0
+N06,75,20 Av,3.0
+N07,76,Bay Pkwy,3.0
+N08,77,Kings Hwy,3.0
+N09,78,Avenue U,3.0
+N10,79,86 St,3.0
+J12,80,121 St,3.0
+J13,81,111 St,3.0
+J14,82,104 St,3.0
+J15,83,Woodhaven Blvd,3.0
+J16,84,85 St-Forest Pkwy,3.0
+J17,85,75 St-Elderts Ln,3.0
+J19,86,Cypress Hills,3.0
+J20,87,Crescent St,3.0
+J21,88,Norwood Av,3.0
+J22,89,Cleveland St,3.0
+J23,90,Van Siclen Av,3.0
+J24,91,Alabama Av,3.0
+J27,621,Broadway Junction,0.0
+J28,93,Chauncey St,3.0
+J29,94,Halsey St,3.0
+J30,95,Gates Av,3.0
+J31,96,Kosciuszko St,3.0
+M11,97,Myrtle Av,0.0
+M12,98,Flushing Av,3.0
+M13,99,Lorimer St,3.0
+M14,100,Hewes St,3.0
+M16,101,Marcy Av,0.0
+M18,625,Delancey St-Essex St,3.0
+M19,103,Bowery,3.0
+M20,623,Canal St,3.0
+M21,622,Chambers St,3.0
+M22,628,Fulton St,3.0
+M23,107,Broad St,3.0
+M01,108,Middle Village-Metropolitan Av,3.0
+M04,109,Fresh Pond Rd,3.0
+M05,110,Forest Av,3.0
+M06,111,Seneca Av,3.0
+M08,630,Myrtle-Wyckoff Avs,3.0
+M09,113,Knickerbocker Av,3.0
+M10,114,Central Av,3.0
+L01,618,8 Av,3.0
+L02,601,6 Av,3.0
+L03,602,14 St-Union Sq,3.0
+L05,118,3 Av,3.0
+L06,119,1 Av,3.0
+L08,120,Bedford Av,3.0
+L10,629,Lorimer St,3.0
+L11,122,Graham Av,3.0
+L12,123,Grand St,3.0
+L13,124,Montrose Av,3.0
+L14,125,Morgan Av,3.0
+L15,126,Jefferson St,3.0
+L16,127,DeKalb Av,3.0
+L17,630,Myrtle-Wyckoff Avs,3.0
+L19,129,Halsey St,3.0
+L20,130,Wilson Av,3.0
+L21,131,Bushwick Av-Aberdeen St,3.0
+L22,621,Broadway Junction,3.0
+L24,133,Atlantic Av,3.0
+L25,134,Sutter Av,3.0
+L26,135,Livonia Av,3.0
+L27,136,New Lots Av,3.0
+L28,137,East 105 St,3.0
+L29,138,Canarsie-Rockaway Pkwy,3.0
+S01,627,Franklin Av,3.0
+S03,141,Park Pl,3.0
+S04,626,Botanic Garden,3.0
+A02,143,Inwood-207 St,3.0
+A03,144,Dyckman St,3.0
+A05,145,190 St,3.0
+A06,146,181 St,3.0
+A07,147,175 St,3.0
+A09,605,168 St,0.0
+A10,149,163 St-Amsterdam Av,3.0
+A11,150,155 St,3.0
+A12,151,145 St,0.0
+D13,151,145 St,0.0
+A14,152,135 St,3.0
+A15,153,125 St,0.0
+A16,154,116 St,3.0
+A17,155,Cathedral Pkwy (110 St),3.0
+A18,156,103 St,3.0
+A19,157,96 St,3.0
+A20,158,86 St,3.0
+A21,159,81 St-Museum of Natural History,3.0
+A22,160,72 St,3.0
+A24,614,59 St-Columbus Circle,0.0
+A25,162,50 St,3.0
+A27,611,42 St-Port Authority Bus Terminal,0.0
+A28,164,34 St-Penn Station,5.0
+A30,165,23 St,3.0
+A31,618,14 St,0.0
+A32,167,W 4 St-Wash Sq,0.0
+D20,167,W 4 St-Wash Sq,0.0
+A33,168,Spring St,3.0
+A34,169,Canal St,0.0
+A36,624,Chambers St,3.0
+E01,624,World Trade Center,3.0
+A38,628,Fulton St,3.0
+A40,173,High St,3.0
+A41,636,Jay St-MetroTech,3.0
+A42,175,Hoyt-Schermerhorn Sts,3.0
+A43,176,Lafayette Av,3.0
+A44,177,Clinton-Washington Avs,3.0
+A45,627,Franklin Av,3.0
+A46,179,Nostrand Av,3.0
+A47,180,Kingston-Throop Avs,3.0
+A48,181,Utica Av,0.0
+A49,182,Ralph Av,3.0
+A50,183,Rockaway Av,3.0
+A51,621,Broadway Junction,0.0
+A52,185,Liberty Av,3.0
+A53,186,Van Siclen Av,3.0
+A54,187,Shepherd Av,3.0
+A55,188,Euclid Av,0.0
+A57,189,Grant Av,3.0
+A59,190,80 St,3.0
+A60,191,88 St,3.0
+A61,192,Rockaway Blvd,3.0
+A63,193,104 St,3.0
+A64,194,111 St,3.0
+A65,195,Ozone Park-Lefferts Blvd,3.0
+H01,196,Aqueduct Racetrack,3.0
+H02,197,Aqueduct-N Conduit Av,3.0
+H03,198,Howard Beach-JFK Airport,3.0
+H04,199,Broad Channel,3.0
+H12,200,Beach 90 St,3.0
+H13,201,Beach 98 St,3.0
+H14,202,Beach 105 St,3.0
+H15,203,Rockaway Park-Beach 116 St,3.0
+H06,204,Beach 67 St,3.0
+H07,205,Beach 60 St,3.0
+H08,206,Beach 44 St,3.0
+H09,207,Beach 36 St,3.0
+H10,208,Beach 25 St,3.0
+H11,209,Far Rockaway-Mott Av,3.0
+D01,210,Norwood-205 St,3.0
+D03,211,Bedford Park Blvd,0.0
+D04,212,Kingsbridge Rd,0.0
+D05,213,Fordham Rd,0.0
+D06,214,182-183 Sts,3.0
+D07,215,Tremont Av,0.0
+D08,216,174-175 Sts,3.0
+D09,217,170 St,3.0
+D10,218,167 St,3.0
+D11,604,161 St-Yankee Stadium,3.0
+D12,220,155 St,3.0
+B04,221,21 St-Queensbridge,3.0
+B06,222,Roosevelt Island,3.0
+B08,223,Lexington Av/63 St,3.0
+B10,224,57 St,3.0
+D15,225,47-50 Sts-Rockefeller Ctr,5.0
+D16,609,42 St-Bryant Pk,0.0
+D17,607,34 St-Herald Sq,0.0
+D18,228,23 St,3.0
+D19,601,14 St,3.0
+D21,619,Broadway-Lafayette St,0.0
+D22,231,Grand St,3.0
+F14,232,2 Av,5.0
+F15,625,Delancey St-Essex St,3.0
+F16,234,East Broadway,3.0
+F18,235,York St,3.0
+F20,236,Bergen St,3.0
+F21,237,Carroll St,3.0
+F22,238,Smith-9 Sts,3.0
+F23,608,4 Av-9 St,3.0
+F24,240,7 Av,0.0
+F25,241,15 St-Prospect Park,3.0
+F26,242,Fort Hamilton Pkwy,3.0
+F27,243,Church Av,0.0
+F29,244,Ditmas Av,3.0
+F30,245,18 Av,3.0
+F31,246,Avenue I,3.0
+F32,247,Bay Pkwy,3.0
+F33,248,Avenue N,3.0
+F34,249,Avenue P,3.0
+F35,250,Kings Hwy,3.0
+F36,251,Avenue U,3.0
+F38,252,Avenue X,3.0
+F39,253,Neptune Av,3.0
+F01,254,Jamaica-179 St,3.0
+F02,255,169 St,3.0
+F03,256,Parsons Blvd,3.0
+F04,257,Sutphin Blvd,3.0
+F05,258,Briarwood,3.0
+F06,259,Kew Gardens-Union Tpke,0.0
+F07,260,75 Av,3.0
+G08,261,Forest Hills-71 Av,0.0
+G09,262,67 Av,3.0
+G10,263,63 Dr-Rego Park,3.0
+G11,264,Woodhaven Blvd,3.0
+G12,265,Grand Av-Newtown,3.0
+G13,266,Elmhurst Av,3.0
+G14,616,Jackson Hts-Roosevelt Av,3.0
+G15,268,65 St,3.0
+G16,269,Northern Blvd,3.0
+G18,270,46 St,3.0
+G19,271,Steinway St,3.0
+G20,272,36 St,3.0
+G21,273,Queens Plaza,3.0
+F09,606,Court Sq-23 St,3.0
+F11,612,Lexington Av/53 St,3.0
+F12,276,5 Av/53 St,3.0
+D14,277,7 Av,3.0
+G05,278,Jamaica Center-Parsons/Archer,3.0
+G06,279,Sutphin Blvd-Archer Av-JFK Airport,3.0
+G07,280,Jamaica-Van Wyck,3.0
+G22,606,Court Sq,3.0
+G24,282,21 St,3.0
+G26,283,Greenpoint Av,3.0
+G28,284,Nassau Av,3.0
+G29,629,Metropolitan Av,3.0
+G30,286,Broadway,3.0
+G31,287,Flushing Av,3.0
+G32,288,Myrtle-Willoughby Avs,3.0
+G33,289,Bedford-Nostrand Avs,3.0
+G34,290,Classon Av,3.0
+G35,291,Clinton-Washington Avs,3.0
+G36,292,Fulton St,3.0
+101,293,Van Cortlandt Park-242 St,3.0
+103,294,238 St,3.0
+104,295,231 St,3.0
+106,296,Marble Hill-225 St,3.0
+107,297,215 St,3.0
+108,298,207 St,3.0
+109,299,Dyckman St,3.0
+110,300,191 St,3.0
+111,301,181 St,3.0
+112,605,168 St-Washington Hts,3.0
+113,303,157 St,3.0
+114,304,145 St,3.0
+115,305,137 St-City College,3.0
+116,306,125 St,3.0
+117,307,116 St-Columbia University,3.0
+118,308,Cathedral Pkwy (110 St),3.0
+119,309,103 St,3.0
+120,310,96 St,3.0
+121,311,86 St,3.0
+122,312,79 St,3.0
+123,313,72 St,0.0
+124,314,66 St-Lincoln Center,3.0
+125,614,59 St-Columbus Circle,3.0
+126,316,50 St,3.0
+127,611,Times Sq-42 St,0.0
+128,318,34 St-Penn Station,5.0
+129,319,28 St,3.0
+130,320,23 St,3.0
+131,321,18 St,3.0
+132,601,14 St,0.0
+133,323,Christopher St-Stonewall,3.0
+134,324,Houston St,3.0
+135,325,Canal St,3.0
+136,326,Franklin St,3.0
+137,327,Chambers St,3.0
+138,328,WTC Cortlandt,3.0
+139,329,Rector St,3.0
+142,635,South Ferry,3.0
+228,624,Park Place,3.0
+229,628,Fulton St,3.0
+230,333,Wall St,3.0
+231,334,Clark St,3.0
+232,620,Borough Hall,3.0
+233,336,Hoyt St,3.0
+234,337,Nevins St,0.0
+235,617,Atlantic Av-Barclays Ctr,5.0
+236,339,Bergen St,3.0
+237,340,Grand Army Plaza,3.0
+238,341,Eastern Pkwy-Brooklyn Museum,3.0
+239,626,Franklin Av-Medgar Evers College,0.0
+248,343,Nostrand Av,3.0
+249,344,Kingston Av,3.0
+250,345,Crown Hts-Utica Av,0.0
+251,346,Sutter Av-Rutland Rd,3.0
+252,347,Saratoga Av,3.0
+253,348,Rockaway Av,3.0
+254,349,Junius St,3.0
+255,350,Pennsylvania Av,3.0
+256,351,Van Siclen Av,3.0
+257,352,New Lots Av,3.0
+241,353,President St-Medgar Evers College,3.0
+242,354,Sterling St,3.0
+243,355,Winthrop St,3.0
+244,356,Church Av,3.0
+245,357,Beverly Rd,3.0
+246,358,Newkirk Av-Little Haiti,3.0
+247,359,Flatbush Av-Brooklyn College,3.0
+601,360,Pelham Bay Park,3.0
+602,361,Buhre Av,3.0
+603,362,Middletown Rd,3.0
+604,363,Westchester Sq-E Tremont Av,3.0
+606,364,Zerega Av,3.0
+607,365,Castle Hill Av,3.0
+608,366,Parkchester,0.0
+609,367,St Lawrence Av,3.0
+610,368,Morrison Av-Soundview,3.0
+611,369,Elder Av,3.0
+612,370,Whitlock Av,3.0
+613,371,Hunts Point Av,0.0
+614,372,Longwood Av,3.0
+615,373,E 149 St,3.0
+616,374,E 143 St-St Mary's St,3.0
+617,375,Cypress Av,3.0
+618,376,Brook Av,3.0
+619,377,3 Av-138 St,0.0
+401,378,Woodlawn,3.0
+402,379,Mosholu Pkwy,3.0
+405,380,Bedford Park Blvd-Lehman College,3.0
+406,381,Kingsbridge Rd,3.0
+407,382,Fordham Rd,3.0
+408,383,183 St,3.0
+409,384,Burnside Av,0.0
+410,385,176 St,3.0
+411,386,Mt Eden Av,3.0
+412,387,170 St,3.0
+413,388,167 St,3.0
+414,604,161 St-Yankee Stadium,3.0
+415,603,149 St-Grand Concourse,0.0
+416,391,138 St-Grand Concourse,3.0
+621,392,125 St,3.0
+622,393,116 St,3.0
+623,394,110 St,3.0
+624,395,103 St,3.0
+625,396,96 St,3.0
+626,397,86 St,3.0
+627,398,77 St,3.0
+628,399,68 St-Hunter College,3.0
+629,613,59 St,3.0
+630,612,51 St,3.0
+631,610,Grand Central-42 St,0.0
+632,403,33 St,3.0
+633,404,28 St,3.0
+634,405,23 St-Baruch College,3.0
+635,602,14 St-Union Sq,0.0
+636,407,Astor Pl,3.0
+637,619,Bleecker St,3.0
+638,409,Spring St,3.0
+639,623,Canal St,3.0
+640,622,Brooklyn Bridge-City Hall,0.0
+418,628,Fulton St,3.0
+419,413,Wall St,3.0
+420,414,Bowling Green,3.0
+423,620,Borough Hall,3.0
+201,416,Wakefield-241 St,3.0
+204,417,Nereid Av,3.0
+205,418,233 St,3.0
+206,419,225 St,3.0
+207,420,219 St,3.0
+208,421,Gun Hill Rd,3.0
+209,422,Burke Av,3.0
+210,423,Allerton Av,3.0
+211,424,Pelham Pkwy,3.0
+212,425,Bronx Park East,3.0
+213,426,E 180 St,3.0
+214,427,West Farms Sq-E Tremont Av,3.0
+215,428,174 St,3.0
+216,429,Freeman St,3.0
+217,430,Simpson St,3.0
+218,431,Intervale Av,3.0
+219,432,Prospect Av,3.0
+220,433,Jackson Av,3.0
+221,434,3 Av-149 St,3.0
+222,603,149 St-Grand Concourse,3.0
+301,436,Harlem-148 St,3.0
+302,437,145 St,3.0
+224,438,135 St,3.0
+225,439,125 St,3.0
+226,440,116 St,3.0
+227,441,110 St-Malcolm X Plaza,0.0
+501,442,Eastchester-Dyre Av,3.0
+502,443,Baychester Av,3.0
+503,444,Gun Hill Rd,3.0
+504,445,Pelham Pkwy,3.0
+505,446,Morris Park,3.0
+701,447,Flushing-Main St,3.0
+702,448,Mets-Willets Point,3.0
+705,449,111 St,3.0
+706,450,103 St-Corona Plaza,3.0
+707,451,Junction Blvd,0.0
+708,452,90 St-Elmhurst Av,3.0
+709,453,82 St-Jackson Hts,3.0
+710,616,74 St-Broadway,3.0
+711,455,69 St,3.0
+712,456,61 St-Woodside,0.0
+713,457,52 St,3.0
+714,458,46 St-Bliss St,3.0
+715,459,40 St-Lowery St,3.0
+716,460,33 St-Rawson St,3.0
+R09,461,Queensboro Plaza,3.0
+718,461,Queensboro Plaza,0.0
+719,606,Court Sq,3.0
+720,463,Hunters Point Av,3.0
+721,464,Vernon Blvd-Jackson Av,3.0
+723,610,Grand Central-42 St,3.0
+724,609,5 Av,3.0
+725,611,Times Sq-42 St,3.0
+902,611,Times Sq-42 St,3.0
+901,610,Grand Central-42 St,3.0
+726,471,34 St-Hudson Yards,3.0
+Q05,475,96 St,3.0
+Q04,476,86 St,3.0
+Q03,477,72 St,3.0

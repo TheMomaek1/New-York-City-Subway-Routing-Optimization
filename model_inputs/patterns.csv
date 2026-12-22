@@ -1,0 +1,99 @@
+pattern,route_id,direction_id,headsign,trains,run_minutes,share
+1,1,0,137 St-City College,4,36.0,0.28571
+2,1,0,Van Cortlandt Park-242 St,10,56.0,0.71429
+3,1,1,South Ferry,11,59.5,0.64706
+4,1,1,South Ferry,4,57.75,0.23529
+5,1,1,South Ferry,2,39.25,0.11765
+6,2,0,Wakefield-241 St,8,96.0,0.88889
+7,2,0,Wakefield-241 St,1,100.5,0.11111
+8,2,1,Flatbush Av-Brooklyn College,7,103.5,0.63636
+9,2,1,New Lots Av,2,109.75,0.18182
+10,2,1,Flatbush Av-Brooklyn College,2,101.25,0.18182
+11,3,0,Harlem-148 St,7,69.5,1.0
+12,3,1,New Lots Av,6,70.75,0.54545
+13,3,1,New Lots Av,5,65.5,0.45455
+14,4,0,Burnside Av,4,59.25,0.33333
+15,4,0,Woodlawn,7,71.5,0.58333
+16,4,0,Woodlawn,1,51.5,0.08333
+17,4,1,Crown Hts-Utica Av,11,78.5,0.84615
+18,4,1,Crown Hts-Utica Av,2,72.75,0.15385
+19,5,0,E 180 St,2,77.0,0.22222
+20,5,0,Eastchester-Dyre Av,6,88.75,0.66667
+21,5,0,Eastchester-Dyre Av,1,92.5,0.11111
+22,5,1,Bowling Green,1,71.0,0.06667
+23,5,1,Flatbush Av-Brooklyn College,4,98.25,0.26667
+24,5,1,Crown Hts-Utica Av,1,88.5,0.06667
+25,5,1,Bowling Green,1,50.0,0.06667
+26,5,1,Bowling Green,2,66.5,0.13333
+27,5,1,Flatbush Av-Brooklyn College,5,92.5,0.33333
+28,5,1,Crown Hts-Utica Av,1,81.5,0.06667
+29,6,0,3 Av-138 St,3,34.0,0.1875
+30,6,0,Parkchester,5,50.5,0.3125
+31,6,0,Pelham Bay Park,8,60.0,0.5
+32,6,1,Brooklyn Bridge-City Hall,8,54.0,1.0
+33,6X,1,Brooklyn Bridge-City Hall,10,60.0,1.0
+34,7,0,Mets-Willets Point,8,35.75,0.30769
+35,7,0,Flushing-Main St,18,38.0,0.69231
+36,7,1,34 St-Hudson Yards,7,41.5,0.53846
+37,7,1,34 St-Hudson Yards,6,37.25,0.46154
+38,7X,1,34 St-Hudson Yards,14,37.5,1.0
+39,A,0,Inwood-207 St,6,78.75,0.4
+40,A,0,168 St,2,93.0,0.13333
+41,A,0,Dyckman St,2,99.25,0.13333
+42,A,0,Inwood-207 St,2,102.0,0.13333
+43,A,0,Dyckman St,1,96.5,0.06667
+44,A,0,Inwood-207 St,2,97.5,0.13333
+45,A,1,Ozone Park-Lefferts Blvd,5,76.5,0.55556
+46,A,1,Far Rockaway-Mott Av,4,97.75,0.44444
+47,B,0,145 St,1,65.0,0.1
+48,B,0,Kingsbridge Rd,3,83.0,0.3
+49,B,0,Bedford Park Blvd,6,84.0,0.6
+50,B,1,Brighton Beach,6,84.0,1.0
+51,C,0,168 St,7,75.0,1.0
+52,C,1,Euclid Av,6,71.75,1.0
+53,D,0,Norwood-205 St,3,89.0,0.33333
+54,D,0,Norwood-205 St,6,96.5,0.66667
+55,D,1,Coney Island-Stillwell Av,7,93.5,0.875
+56,D,1,Coney Island-Stillwell Av,1,90.0,0.125
+57,E,0,Jamaica-179 St,1,48.5,0.07143
+58,E,0,Jamaica Center-Parsons/Archer,13,49.5,0.92857
+59,E,1,World Trade Center,2,47.5,0.14286
+60,E,1,World Trade Center,12,48.0,0.85714
+61,F,0,Jamaica-179 St,7,95.5,0.63636
+62,F,0,Jamaica-179 St,1,75.0,0.09091
+63,F,0,Jamaica-179 St,1,86.5,0.09091
+64,F,0,Jamaica-179 St,2,88.0,0.18182
+65,F,1,Kings Hwy,7,85.0,0.46667
+66,F,1,Coney Island-Stillwell Av,8,96.25,0.53333
+67,FS,0,Franklin Av,6,7.0,1.0
+68,FS,1,Prospect Park,6,6.5,1.0
+69,FX,0,Jamaica-179 St,1,86.5,1.0
+70,G,0,Court Sq,8,35.5,1.0
+71,G,1,Church Av,8,36.25,1.0
+72,GS,0,Times Sq-42 St,18,1.5,1.0
+73,GS,1,Grand Central-42 St,18,1.5,1.0
+74,H,0,Broad Channel,4,9.0,1.0
+75,H,1,Rockaway Park-Beach 116 St,4,9.0,1.0
+76,J,0,Broadway Junction,2,29.5,0.2
+77,J,0,Jamaica Center-Parsons/Archer,8,55.0,0.8
+78,J,1,Broad St,2,52.5,0.28571
+79,J,1,Broad St,5,48.5,0.71429
+80,L,0,8 Av,5,20.5,0.25
+81,L,0,8 Av,4,35.0,0.2
+82,L,0,8 Av,11,37.5,0.55
+83,L,1,Myrtle-Wyckoff Avs,6,20.0,0.33333
+84,L,1,Canarsie-Rockaway Pkwy,12,35.0,0.66667
+85,M,0,Forest Hills-71 Av,8,71.75,1.0
+86,M,1,Middle Village-Metropolitan Av,9,73.5,1.0
+87,N,0,96 St,2,65.5,0.22222
+88,N,0,Astoria-Ditmars Blvd,5,78.0,0.55556
+89,N,0,Astoria-Ditmars Blvd,2,75.0,0.22222
+90,N,1,Coney Island-Stillwell Av,6,74.0,1.0
+91,Q,0,96 St,9,64.5,1.0
+92,Q,1,Coney Island-Stillwell Av,9,64.0,1.0
+93,R,0,Forest Hills-71 Av,9,87.5,1.0
+94,R,1,Bay Pkwy,1,87.5,0.1
+95,R,1,Bay Ridge-95 St,9,87.0,0.9
+96,W,0,Astoria-Ditmars Blvd,6,43.0,1.0
+97,W,1,Whitehall St-South Ferry,6,43.5,1.0
+98,Z,1,Broad St,4,48.5,1.0
