@@ -2,6 +2,8 @@
 
 How often should each New York City subway line run in the morning rush? This project answers with a mixed-integer linear program (MILP) that sets trains per hour on every line, then measures the result against the published timetable.
 
+It started as a team project in late 2025 and was rebuilt in December 2026. Every result here comes from the rebuilt model, and [the first version](#the-first-version) is kept as a record.
+
 **Result:** using no more train time than the published timetable, the optimized one lowers total rider time by **0.45%**, for weekdays from 8 to 9 AM. That is about 6.5 seconds per rider, or 680 rider-hours each morning.
 
 ![Change in trains per hour by line](results/frequency_changes.png)
